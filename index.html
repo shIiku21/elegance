@@ -1,0 +1,91 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechMart — Simple Electronics Shop</title>
+  <!-- Link to our CSS file -->
+  <link rel="stylesheet" href="style.css">
+  
+<body>
+
+  <!-- HEADER: logo + navigation -->
+  <header>
+    <div class="header-inner">
+      <h1 class="logo">TechMart</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION: big welcome message -->
+  <section id="home" class="hero">
+    <h2>Welcome to TechMart</h2>
+    <p>Your simple shop for phones, laptops, and accessories.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </section>
+
+  <!-- PRODUCTS SECTION: grid of product cards -->
+  <section id="products" class="products">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="images/phone.jpg" alt="Smartphone">
+        <h3>Smartphone</h3>
+        <p class="price">$299</p>
+        <button class="add-btn" data-product="Smartphone">Add to Cart</button>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="images/laptop.jpg" alt="Laptop">
+        <h3>Laptop</h3>
+        <p class="price">$799</p>
+        <button class="add-btn" data-product="Laptop">Add to Cart</button>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="images/headphones.jpg" alt="Headphones">
+        <h3>Headphones</h3>
+        <p class="price">$59</p>
+        <button class="add-btn" data-product="Headphones">Add to Cart</button>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="images/smartwatch.jpg" alt="Smartwatch">
+        <h3>Smartwatch</h3>
+        <p class="price">$199</p>
+        <button class="add-btn" data-product="Smartwatch">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT / NEWSLETTER SECTION with a simple form -->
+  <section id="contact" class="contact">
+    <h2>Stay in Touch</h2>
+    <p>Subscribe to our newsletter for deals.</p>
+    <form id="newsletter-form">
+      <input type="email" id="email" placeholder="Enter your email" required>
+      <button type="submit" class="btn">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 TechMart. All rights reserved.</p>
+  </footer>
+
+  <!-- Link to our JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>

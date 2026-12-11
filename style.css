@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechMart — Simple Electronics Shop</title>
+  <!-- Link to our CSS file -->
+  <link rel="stylesheet" href="style.css">
+  
+<body>
+
+  <!-- HEADER: logo + navigation -->
+  <header>
+    <div class="header-inner">
+      <h1 class="logo">TechMart</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION: big welcome message -->
+  <section id="home" class="hero">
+    <h2>Welcome to TechMart</h2>
+    <p>Your simple shop for phones, laptops, and accessories.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </section>
+
+  <!-- PRODUCTS SECTION: grid of product cards -->
+  <section id="products" class="products">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="images/hdmi.jpg" alt="this is an image of a hdmi plitter" width="200">
+        <h3>Smartphone</h3>
+        <p class="price">ksh299</p>
+        <button class="add-btn" data-product="hdmi splitter">Add to Cart</button>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="images/hdmi.jpg" alt="hdmi" width="200">
+        <p class="price">ksh799</p>
+        <button class="add-btn" data-product="ps">Add to Cart</button>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="images/mouse.jpg" alt="mouse" width="200">
+        <h3>Headphones</h3>
+        <p class="price">ksh59</p>
+        <button class="add-btn" data-product="mouse">Add to Cart</button>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="images/WhatsApp Image 2026-11-09 at 13.47.29.jpeg" alt="Steel-strap" width="200">
+        <h3>Smartwatch</h3>
+        <p class="price">ksh199</p>
+        <button class="add-btn" data-product="Steel-strap">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT / NEWSLETTER SECTION with a simple form -->
+  <section id="contact" class="contact">
+    <h2>Stay in Touch</h2>
+    <p>Subscribe to our newsletter for deals.</p>
+    <form id="newsletter-form">
+      <input type="email" id="email" placeholder="Enter your email" required>
+      <button type="submit" class="btn">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 TechMart. All rights reserved.</p>
+  </footer>
+
+  <!-- Link to our JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
+/* ---------- RESET & BASE ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  background-color: #1a1a2e;
+  color: white;
+  padding: 15px 20px;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 28px;
+  color: #ff9900;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ff9900;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  background-color: #16213e;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn {
+  display: inline-block;
+  background-color: #ff9900;
+  color: #1a1a2e;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #e68a00;
+}
+
+/* ---------- PRODUCTS ---------- */
+.products {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.products h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #1a1a2e;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.product-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  width: 220px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.product-card h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+.price {
+  color: #ff9900;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.add-btn {
+  background-color: #1a1a2e;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.add-btn:hover {
+  background-color: #ff9900;
+  color: #1a1a2e;
+}
+
+/* ---------- CONTACT ---------- */
+.contact {
+  background-color: #e0e0e0;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 40px;
+}
+
+.contact h2 {
+  margin-bottom: 10px;
+}
+
+.contact p {
+  margin-bottom: 20px;
+}
+
+#newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#newsletter-form input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  background-color: #1a1a2e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 0;
+}
+// Wait for the page to load before running any code
+document.addEventListener('DOMContentLoaded', function () {
+
+  // ---------- ADD TO CART BUTTONS ----------
+  // Select all buttons with class "add-btn"
+  const addButtons = document.querySelectorAll('.add-btn');
+
+  // Loop through each button and add a click event
+  addButtons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      // Get the product name from the data-product attribute
+      const productName = button.getAttribute('data-product');
+      // Show an alert
+      alert('Added ' + productName + ' to cart!');
+    });
+  });
+
+  // ---------- NEWSLETTER FORM VALIDATION ----------
+  const form = document.getElementById('newsletter-form');
+  const emailInput = document.getElementById('email');
+
+  form.addEventListener('submit', function (event) {
+    // Prevent the page from reloading
+    event.preventDefault();
+
+    const email = emailInput.value.trim();
+
+    // Simple validation: check if empty or missing @
+    if (email === '' || !email.includes('@')) {
+      alert('Please enter a valid email address.');
+    } else {
+      alert('Thank you for subscribing, ' + email + '!');
+      emailInput.value = ''; // clear the input
+    }
+  });
+
+}); 
